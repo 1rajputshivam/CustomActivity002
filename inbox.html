@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Custom Activity Daytime Logic Tester</title>
+    <meta charset="UTF-8" />
+</head>
+<body>
+
+    <h2>Local Tester – Daytime / Blackout Window Logic</h2>
+
+    <p>
+        This test checks whether a contact is eligible to receive communication
+        based on the <b>current local time</b> of the selected country.
+    </p>
+
+    <button id="runButton">Run Test</button>
+
+    <pre id="output" style="background:#f4f4f4; padding:15px; border-radius:6px;">
+Result will appear here...
+    </pre>
+
+    <!-- Luxon (Required) -->
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3/build/global/luxon.min.js"></script>
+
+    <!-- Custom Activity Logic -->
+    <script src="activity.js"></script>
+
+    <!-- Test Script -->
+    <script src="test.js"></script>
+
+    <script>
+        document.getElementById("runButton")
+            .addEventListener("click", runTest);
+    </script>
+
+</body>
+</html>
